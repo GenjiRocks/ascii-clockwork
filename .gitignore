@@ -1,0 +1,27 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Instagram exports, source bundles and local reference footage
+/Reel/
+/Video-*.mp4
+
+# Generated hosting output and local Vercel settings
+/dist/
+/.vercel/

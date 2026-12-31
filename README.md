@@ -2,14 +2,26 @@
 
 A self-winding wall clock simulation drawn with 124,362 text characters. Python generates the 41 layers. JavaScript animates the movement, sets the hands to local time and reveals the matching code as the clock assembles.
 
-## Run locally
+## Start with a double-click
 
-Use Python 3.10 or newer and a modern web browser. No third-party packages are needed.
+1. Download the project ZIP and extract it.
+2. Double-click **Start.html** to open Meridian in a modern browser on Windows, macOS or Linux.
 
-1. Download and unzip this project.
-2. Open a terminal in the folder containing `clock.py`.
-3. Run `python3 clock.py` on macOS or Linux, or `py clock.py` on Windows.
-4. Visit [http://127.0.0.1:8765/](http://127.0.0.1:8765/). Keep the terminal open while using the clock. Press Ctrl+C to stop the server.
+The entire app runs offline. No Python, packages or terminal are required. You can also share just `Start.html`.
+
+## Development
+
+Use Python 3.10 or newer. All Python dependencies are in the standard library.
+
+- Run `python3 clock.py` and visit [http://127.0.0.1:8765/](http://127.0.0.1:8765/). Stop the server with Ctrl+C.
+- After editing the source, run `python3 build.py` to refresh `Start.html`. Include this generated file in commits so GitHub downloads work offline.
+- On Windows, replace `python3` with `py`.
+
+## Deploy to Vercel
+
+Import the GitHub repository into Vercel with the project root set to the folder containing `vercel.json`. Choose **Other** for the framework preset and leave the build and output overrides disabled. Deploy when ready.
+
+The included configuration runs `python3 build.py --site` and publishes `dist/index.html`. Each build regenerates the clock from source. Visitors use a static page with no server process or environment variables.
 
 ## Explore
 
@@ -25,4 +37,3 @@ Use Python 3.10 or newer and a modern web browser. No third-party packages are n
 - `motion.js` calculates hand positions and simulates winding.
 
 The mechanical animation is illustrative. The hands use the device clock independently of the simulated power reserve.
-# ascii-clockwork
